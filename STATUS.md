@@ -130,3 +130,10 @@ built fresh in this session, no library, no network requests, no copied game cod
   submit sebelum itu.
 
 ## SIAP SUBMIT — menunggu agen utama
+
+## SUBMITTED 2026-12-08 ~00:1x WIB (main agent)
+- Submission: 01a2517c-6ed4-73af-8927-875021b35d6e, claim AF-R5WKJ-1DVJ4-WFTJ1-KE2P7
+- Commit: 38f4c093fcb856dfd815b337c95eed203e47f424 (local+remote HEAD)
+- Bundle: v2 sha256 3241eb86482f8384469ede1b2f3e0fe7bfc4b7b6d0e08a592b541bb58a00490b
+- Kit check: 14/14 pass, reproduces 88.5%, priced 3 rows (builder 7ee3d831 + coordinator 98a652af)
+- Stage: CHECKED at submit. Blind r1 cutoff 2026-12-07T22:00Z (8 Des 05:00 WIB), closes 2026-12-08T16:00Z (23:00 WIB), result due 2026-12-23.
